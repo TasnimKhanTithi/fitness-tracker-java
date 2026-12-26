@@ -1,6 +1,6 @@
 # Fitness Tracker (Java)
 
-A console app for tracking fitness goals and daily habits. It was a university group project for practising object-oriented programming.
+A Java app for tracking fitness goals and daily habits. It has a full console version and a small Swing window version. It was a university group project for practising object-oriented programming.
 
 ## Features
 
@@ -8,6 +8,12 @@ A console app for tracking fitness goals and daily habits. It was a university g
 - Set goals with a target, a deadline and a progress bar
 - Log calories, workouts, food, water, sleep, mood and activities
 - Calculate BMI and show simple recommendations
+
+## Window version
+
+![Swing windows](images/gui.png)
+
+The window version can create users, log in and add goals. Goal progress is still printed in the console.
 
 ## Concepts used
 
@@ -25,7 +31,8 @@ You need Java 14 or newer.
 
 ```bash
 javac -encoding UTF-8 -d out src/*.java
-java -cp out FitnessTrackerApp
+java -cp out FitnessTrackerApp      # console version
+java -cp out FitnessTrackerAppGUI   # window version
 ```
 
 ## Example
@@ -45,6 +52,7 @@ Progress: 50%
 
 ## Next steps
 
+- Add the remaining console features to the window version
 - Save user data to a file or database
 - Handle wrong input
 - Add unit tests
